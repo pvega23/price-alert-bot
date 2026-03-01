@@ -1,0 +1,8 @@
+{
+  "alerts": [
+    {"pair": "BTC-USD", "threshold": 90000, "direction": "above"},
+    {"pair": "BTC-USD", "threshold": 80000, "direction": "below"},
+    {"pair": "ETH-USD", "threshold": 3000,  "direction": "above"},
+    {"pair": "ETH-USD", "threshold": 2200,  "direction": "below"}
+  ]
+}
